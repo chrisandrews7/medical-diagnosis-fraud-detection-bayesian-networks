@@ -25,6 +25,17 @@ Analysis on the models metrics, structures and original data are available in no
 - [fraud_analysis.ipynb](./fraud_analysis.ipynb)
 - [heart_analysis.ipynb](./heart_analysis.ipynb)
 
+<table>
+<tr>
+<td align="center"><b>Heart Disease</b></td>
+<td align="center"><b>Fraud</b></td>
+</tr>
+<tr>
+<td><img src="./images/heart_structure.png" alt="Heart disease Bayesian network structure"></td>
+<td><img src="./images/fraud_structure.png" alt="Fraud Bayesian network structure"></td>
+</tr>
+</table>
+
 ## Running
 
 ### Evaluate
